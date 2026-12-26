@@ -1,12 +1,15 @@
 {
   "name": "dockernel",
-  "version": "1.0.0",
-  "description": "DocKernel Technical Documentation OS — stateless, zero-retention documentation Q&A, roadmap gap auditing, Markdown/MDX standards verification, and SHA-256 attestation tools via MCP Streamable HTTP.",
+  "version": "1.1.0",
+  "description": "DocKernel Technical Documentation OS — industry-specific, payment-gated, zero-retention documentation Q&A, roadmap gap auditing, Markdown/MDX standards verification, and SHA-256 attestation tools via MCP Streamable HTTP.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "dockernel": {
       "httpUrl": "https://dockernel.techwrittech.com/api/mcp",
-      "description": "DocKernel stateless zero-retention MCP Streamable HTTP server (read-only documentation & verification tools)"
+      "headers": {
+        "Authorization": "Bearer ${DOCKERNEL_API_KEY}"
+      },
+      "description": "DocKernel payment-gated, stateless zero-retention MCP Streamable HTTP server (requires paid dk_live_ API key)"
     }
   }
 }
